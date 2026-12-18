@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Эмилиан Андреев — Мобильные приложения</title>
+    <style>
+        :root {
+            --bg: #f5f7fa;
+            --card: #ffffff;
+            --text: #1f2937;
+            --muted: #6b7280;
+            --accent: #2563eb;
+            --accent-hover: #1d4ed8;
+            --border: #e5e7eb;
+        }
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+            padding: 40px 20px;
+        }
+        .container {
+            max-width: 720px;
+            margin: 0 auto;
+        }
+        header {
+            text-align: center;
+            margin-bottom: 36px;
+        }
+        h1 {
+            font-size: 1.9rem;
+            margin-bottom: 8px;
+            color: #111827;
+        }
+        .subtitle {
+            color: var(--muted);
+            font-size: 1.05rem;
+        }
+        .social-links {
+            margin-top: 18px;
+            display: flex;
+            justify-content: center;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+        .btn {
+            display: inline-block;
+            padding: 10px 20px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 0.95rem;
+            transition: background-color 0.2s, border-color 0.2s;
+        }
+        .btn-primary {
+            background-color: var(--accent);
+            color: #ffffff;
+        }
+        .btn-primary:hover {
+            background-color: var(--accent-hover);
+        }
+        .btn-outline {
+            background-color: var(--card);
+            color: var(--text);
+            border: 1px solid var(--border);
+        }
+        .btn-outline:hover {
+            border-color: var(--accent);
+            color: var(--accent);
+        }
+        .section-title {
+            font-size: 1.25rem;
+            margin-bottom: 16px;
+            color: #111827;
+        }
+        .apps-grid {
+            display: grid;
+            gap: 16px;
+            margin-bottom: 36px;
+        }
+        .app-card {
+            background-color: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 20px;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+        }
+        .app-title {
+            font-size: 1.15rem;
+            font-weight: 600;
+            margin-bottom: 6px;
+            color: #111827;
+        }
+        .app-desc {
+            color: var(--muted);
+            font-size: 0.95rem;
+            margin-bottom: 14px;
+        }
+        .app-links {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+        .app-links a {
+            font-size: 0.88rem;
+            color: var(--accent);
+            text-decoration: none;
+            font-weight: 500;
+        }
+        .app-links a:hover {
+            text-decoration: underline;
+        }
+        footer {
+            text-align: center;
+            color: var(--muted);
+            font-size: 0.88rem;
+            border-top: 1px solid var(--border);
+            padding-top: 20px;
+        }
+        footer a {
+            color: var(--muted);
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Эмилиан Андреев</h1>
+            <p class="subtitle">Независимый разработчик мобильных приложений для Android</p>
+            <div class="social-links">
+                <a href="https://vk.com/club233667081" class="btn btn-primary" target="_blank" rel="noopener">Группа ВКонтакте</a>
+                <a href="mailto:developer.emilian@mail.ru" class="btn btn-outline">Написать на почту</a>
+            </div>
+        </header>
+
+        <main>
+            <h2 class="section-title">Мои приложения</h2>
+            <div class="apps-grid">
+                
+                <div class="app-card">
+                    <div class="app-title">Тающие звёзды — Поэтический сборник</div>
+                    <p class="app-desc">Авторский сборник лирических стихотворений о любви, жизни и природе с удобным поиском, избранным и настройкой чтения.</p>
+                    <div class="app-links">
+                        <a href="https://www.rustore.ru/catalog/app/com.emilian.poetrycollection" target="_blank" rel="noopener">Скачать в RuStore →</a>                        
+                    </div>
+                </div>
+
+                <div class="app-card">
+                    <div class="app-title">Лёгкий блокнот</div>
+                    <p class="app-desc">Быстрые и удобные заметки без лишних настроек для повседневных записей и списков дел.</p>
+                    <div class="app-links">
+                        <a href="https://www.rustore.ru/catalog/app/com.emilian.notepadactivity" target="_blank" rel="noopener">Скачать в RuStore →</a>
+                    </div>
+                </div>
+
+            </div>
+        </main>
+
+        <footer>
+            <p>© 2026 Эмилиан Андреев (Эмил Андреев) · <a href="https://emilian-developer.github.io/privacy-policy/">Политика конфиденциальности</a></p>
+        </footer>
+    </div>
+</body>
+</html>
